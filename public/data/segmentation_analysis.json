@@ -1,0 +1,97 @@
+{
+  "Global": {
+    "By Offerings": {
+      "Product": {
+        "Semen Analyzers/ CASA Systems (Computer Assisted Semen Analysis)": {
+          "Traditional Semen Analyzers/CASA systems": {},
+          "Mobile CASA Systems (mCASA)": {}
+        },
+        "Automated Microscopes & Accessories": {},
+        "Temperature Control Equipment (Temperature controller, Thermal plates, Thermal blocks & Others)": {},
+        "Sample Handling & Consumables": {
+          "Counting Slides/Chambers": {
+            "Reusable": {},
+            "Disposable": {}
+          },
+          "Kits & Reagents": {},
+          "Sample Collection & Handling Consumables (Pipettes & Others)": {},
+          "Others (Centrifuge Tubes & Others)": {}
+        }
+      },
+      "Software": {
+        "CASA / Analysis Software & Others": {}
+      }
+    },
+    "By Animal Type": {
+      "Livestock Animals": {
+        "Cattle (Bull Cow & Others)": {},
+        "Swine": {},
+        "Sheep": {},
+        "Goats": {},
+        "Equine": {},
+        "Others (Poultry etc.)": {}
+      },
+      "Companion Animals": {
+        "Dog": {},
+        "Cat": {},
+        "Bird": {},
+        "Others (Rabbits & Others)": {}
+      },
+      "Other animals": {
+        "Fox & Others": {}
+      }
+    },
+    "By Application": {},
+    "By End User": {},
+    "By Region": {
+      "North America": {
+        "U.S.": {},
+        "Canada": {}
+      },
+      "Europe": {
+        "U.K.": {},
+        "Germany": {},
+        "Italy": {},
+        "France": {},
+        "Spain": {},
+        "Russia": {},
+        "Netherlands": {},
+        "Switzerland": {},
+        "Poland": {},
+        "Belgium": {},
+        "Denmark": {},
+        "Norway": {},
+        "Sweden": {},
+        "Ukraine": {},
+        "Finland": {},
+        "Austria": {},
+        "Rest of Europe": {}
+      },
+      "Asia Pacific": {
+        "China": {},
+        "India": {},
+        "Japan": {},
+        "South Korea": {},
+        "ASEAN": {},
+        "Australia": {},
+        "Rest of Asia Pacific": {}
+      },
+      "Latin America": {
+        "Brazil": {},
+        "Argentina": {},
+        "Mexico": {},
+        "Rest of Latin America": {}
+      },
+      "Middle East": {
+        "GCC": {},
+        "Israel": {},
+        "Rest of Middle East": {}
+      },
+      "Africa": {
+        "North Africa": {},
+        "Central Africa": {},
+        "South Africa": {}
+      }
+    }
+  }
+}
